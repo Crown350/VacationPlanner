@@ -7,6 +7,12 @@
 
 Десктопное приложение для учёта и планирования отпусков с ролевой моделью доступа (сотрудник, руководитель, HR). Все данные хранятся локально в SQLite.
 
+## Скриншоты
+
+| Кабинет руководителя | Аналитика HR |
+| :---: | :---: |
+| ![Кабинет руководителя](docs/screenshots/manager-dashboard.png) | ![Аналитика HR](docs/screenshots/hr-analytics.png) |
+
 ## Возможности
 
 - **Ролевая модель доступа:**
@@ -70,6 +76,7 @@ VacationPlanner/
 ├── main.py                        # Точка входа и GUI (Tkinter)
 ├── database.py                    # Слой работы с SQLite, аутентификация и бизнес-логика
 ├── create_db_mssql.sql            # Эталонный SQL-скрипт схемы для MS SQL Server
+├── docs/screenshots/              # Скриншоты интерфейса
 ├── requirements.txt               # Зависимости Python
 ├── tests/
 │   └── test_vacation_planner.py   # Модульные тесты (unittest)
