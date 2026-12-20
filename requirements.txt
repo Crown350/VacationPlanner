@@ -1,0 +1,4 @@
+pandas>=2.0
+matplotlib>=3.7
+tkcalendar>=1.6.1
+openpyxl>=3.1
